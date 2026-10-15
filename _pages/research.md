@@ -23,7 +23,7 @@ author_profile: true
 **Purchasing Privilege? How Status Cues Affect Police Suspicion in Routine Traffic Stops.** *with Frank R. Baumgartner and Will Spillman.* 2024. *Politics, Groups, and Identities* [[Paper]](https://doi.org/10.1080/21565503.2024.2378034)
 
 ## Working Papers
-**Bipartisan Campaign Messages are Credible Policymaking Signals.** *with Emily Cottle Ommundsen and Rachel Porter.* [[Working Paper]](/files/bipartisan_credible.pdf)
+**Bipartisan Campaign Messages are Credible Policymaking Signals.** *with Emily Cottle Ommundsen and Rachel Porter.* Invited to Revise & Resubmit at *The Journal of Politics* [[Working Paper]](/files/bipartisan_credible.pdf)
 
 **Predicting Partnerships: Congressional Issue Alignment and Legislative Collaboration.** *with Emily Cottle Ommundsen.* [[Working Paper]](/files/predicting_partnerships.pdf)
 
